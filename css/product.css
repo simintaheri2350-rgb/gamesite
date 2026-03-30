@@ -1,0 +1,158 @@
+  body{
+  margin:0;
+}
+
+.page{
+  background-image: url("../images/banner-bg\ \(1\).jpg");
+  background-size: cover;
+  background-position: center;
+    height: 79vh;
+    border-bottom-left-radius: 100px;
+    border-bottom-right-radius: 100px;
+  overflow: hidden;
+}
+
+.sign-btn{
+background:#ff4d5a !important;
+padding:8px 20px;
+border-radius:20px;
+color:white !important;
+}
+
+.our-shop{
+    margin-top: 270px;
+    color: white;
+   
+}
+
+/* product details  */
+
+.product-img{
+    border-radius:25px;
+}
+
+.product-title{
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.price{
+    font-size:22px;
+}
+
+.old-price{
+    text-decoration:line-through;
+    color:#999;
+    margin-right:10px;
+}
+
+.new-price{
+    color:#0d6efd;
+    font-weight:700;
+    font-size:28px;
+}
+
+.product-desc{
+    color:#666;
+    line-height:1.8;
+}
+
+.qty-box{
+    width:98px;
+    height:50px;
+    background:#f3f3f3;
+    border-radius:50px;  
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:600;
+    color:#555;
+}
+
+.add-cart-btn{
+    background:#ff4d5a;
+    color:white;
+    border-radius:30px;
+    padding:12px 25px;
+    font-weight:600;
+    border:none;
+}
+
+
+.add-cart-btn:hover{
+    background:#0d6efd;
+    color:white;
+}
+
+.game-color{
+    color: #999;
+    font-weight: 600;
+}
+.game-info p{
+    margin-bottom:8px;
+}
+
+.game-info span{
+    color:#0d6efd;
+}
+
+/* Description section */
+
+.box-style{
+background: #e3e2e2;
+padding: 20px;
+border-radius: 20px;
+  line-height:1.8;
+
+}
+
+/* related section  */
+
+.category-img{
+    border-radius: 20px;
+     width: 200px;
+    height: 176px;
+  
+}
+
+.item {
+    border-radius: 20px 20px 20px 20px;
+    background:linear-gradient(180deg,#1e7cff,#0a5ad9);
+    width: 200px;
+    height: 200px;
+}
+
+.item h6{
+  color:white;
+font-weight:600;
+text-align: center;
+}
+
+ .auction{
+  line-height: 45px;
+ }
+
+
+ 
+/* footer section  */
+
+ .footer-wrapper{
+  position: relative;
+}
+
+
+.footer-img{
+  height:182px;
+  width:100%;
+  border-radius:100px 100px 0 0;
+}
+
+.footer-text{
+  position:absolute;
+  top:18%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  color:white;
+  text-align:center;
+  width:100%;
+}
